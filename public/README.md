@@ -1,0 +1,1 @@
+Images or assets can be placed here.

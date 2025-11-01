@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --bg-dark: #000000;
+  --text-light: #ffffff;
+  --text-green: #00ff00;
+  --text-red: #ff0000;
+  --secondary-bg: #1a1a1a;
+}
+
+html,body,#root{height:100%}
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell;
+}
+
+/* small rounded circle for flags */
+.flag-wrap{width:46px;height:46px;border-radius:24px;background:linear-gradient(135deg,#fff,#ececec);display:flex;align-items:center;justify-content:center}
+
+.market-list {
+  padding: 16px;
+}
+
+.market-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.currency-pair {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.currency-flag {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.price-info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.price-up {
+  color: var(--text-green);
+}
+
+.price-down {
+  color: var(--text-red);
+}
+
+.change {
+  color: var(--text-green);
+  font-size: 14px;
+}
